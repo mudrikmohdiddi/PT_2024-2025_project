@@ -1,0 +1,6 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="#B0BEC5"/> <!-- Rangi ya pipa -->
+    <corners android:radius="60dp"/> <!-- Kuipa umbo la silinda -->
+    <stroke android:color="#455A64"
+        android:width="4dp"/> <!-- Mstari wa pembeni -->
+</shape>

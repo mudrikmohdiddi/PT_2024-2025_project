@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Top AppBar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="HOME"
+            android:textSize="20dp"
+            android:textStyle="bold"
+            android:padding="17dp"/>
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@drawable/grd"/>
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/topAppBar"
+            style="@style/Widget.Material3.Toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:backgroundTint="?attr/colorPrimary"
+            android:title="Baby Monitor"
+            android:titleTextColor="@android:color/white"
+            app:menu="@menu/top_nav_menu"/>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="?attr/actionBarSize"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:id="@+id/homeScreen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Waste Level"
+                android:textAlignment="center"
+                android:textSize="20dp"
+                android:textStyle="bold"
+                android:padding="17dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="300dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:background="@drawable/suz"
+                android:orientation="horizontal"
+                android:padding="20dp">
+
+                <!-- Metal Waste Cylinder -->
+
+                <FrameLayout
+                    android:layout_width="150dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:layout_margin="5dp">
+
+                    <ProgressBar
+                        android:id="@+id/progressMetal"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:indeterminateOnly="false"
+                        android:max="100"
+                        android:progress="0"
+                        android:rotation="-90"
+                        android:progressDrawable="@drawable/cylinder_metal"
+                        android:layout_gravity="center" />
+
+                    <TextView
+                        android:id="@+id/txtMetalLevel"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:text="Metal:\n0%"
+                        android:textSize="22sp"
+                        android:gravity="center"
+                        android:textColor="#2C0785" />
+                </FrameLayout>
+
+                <!-- Non-Metal Waste Cylinder -->
+                <FrameLayout
+                    android:layout_width="150dp"
+                    android:layout_height="200dp"
+                    android:layout_weight="1"
+                    android:layout_margin="5dp">
+
+                    <ProgressBar
+                        android:id="@+id/progressNonMetal"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:indeterminateOnly="false"
+                        android:max="100"
+                        android:progress="0"
+                        android:rotation="-90"
+                        android:progressDrawable="@drawable/cylinder_nonmetal"
+                        android:layout_gravity="center" />
+
+                    <TextView
+                        android:id="@+id/txtNonMetalLevel"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:text="Non-Metal:\n0%"
+                        android:textSize="22sp"
+                        android:gravity="center"
+                        android:textColor="#2C0785" />
+                </FrameLayout>
+
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/wasteType"
+                android:layout_width="match_parent"
+                android:layout_height="300dp"
+                android:layout_weight="1"
+                android:scaleType="centerCrop"
+                android:gravity="center"
+                android:background="@drawable/bin">
+
+            </ImageView>
+
+            </LinearLayout>
+
+    </ScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

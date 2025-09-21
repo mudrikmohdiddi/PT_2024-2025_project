@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Background circle -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#D3D3D3" /> <!-- light gray -->
+            <size android:width="100dp" android:height="100dp" />
+        </shape>
+    </item>
+
+    <!-- Fan blade 1 -->
+    <item android:top="20dp" android:left="48dp" android:right="48dp">
+        <shape android:shape="rectangle">
+            <size android:height="20dp" android:width="4dp" />
+            <solid android:color="#808080" />
+        </shape>
+    </item>
+
+    <!-- Fan blade 2 (rotated manually) -->
+    <item android:top="48dp" android:left="20dp" android:right="20dp">
+        <shape android:shape="rectangle">
+            <size android:height="4dp" android:width="20dp" />
+            <solid android:color="#808080" />
+        </shape>
+    </item>
+
+</layer-list>
